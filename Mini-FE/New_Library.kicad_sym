@@ -62,25 +62,6 @@
 					(type background)
 				)
 			)
-			(pin no_connect line
-				(at 0 -10.16 90)
-				(length 3.81)
-				(hide yes)
-				(name "NC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
 		(symbol "OPA379AIDCKR_1_0"
 			(pin power_in line

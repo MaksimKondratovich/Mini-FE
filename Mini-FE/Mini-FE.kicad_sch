@@ -2473,25 +2473,6 @@
 						(type background)
 					)
 				)
-				(pin no_connect line
-					(at 0 -10.16 90)
-					(length 3.81)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(symbol "OPA379AIDCKR_1_0"
 				(pin power_in line
@@ -5646,7 +5627,7 @@
 		)
 		(uuid "010d45a1-5a40-46f0-9e94-41a89d6612d9")
 	)
-	(label "INP_ATT"
+	(label "INP_ATT_SE"
 		(at 137.16 30.48 0)
 		(effects
 			(font
@@ -5666,7 +5647,7 @@
 		)
 		(uuid "0575ff08-f331-428b-823d-c373f4957c97")
 	)
-	(label "INN_CON"
+	(label "INN_CON_SE"
 		(at 74.93 72.39 0)
 		(effects
 			(font
@@ -5756,7 +5737,7 @@
 		)
 		(uuid "2c910293-3796-42fb-81ed-fc5acbadb243")
 	)
-	(label "INP_ATT"
+	(label "INP_ATT_D"
 		(at 218.44 134.62 0)
 		(effects
 			(font
@@ -5766,7 +5747,7 @@
 		)
 		(uuid "328b835b-5e7e-4e99-ab66-63078c7b58ff")
 	)
-	(label "INP_CON"
+	(label "INP_CON_SE"
 		(at 74.93 30.48 0)
 		(effects
 			(font
@@ -5776,7 +5757,7 @@
 		)
 		(uuid "32ce6b9b-6af6-42c0-816e-96e482b7709e")
 	)
-	(label "INP_ATT"
+	(label "INP_ATT_D"
 		(at 113.03 194.31 0)
 		(effects
 			(font
@@ -5796,7 +5777,7 @@
 		)
 		(uuid "428dcd45-8e2e-4b0a-96f5-101fdfa87e41")
 	)
-	(label "INN_ATT"
+	(label "INN_ATT_D"
 		(at 113.03 236.22 0)
 		(effects
 			(font
@@ -5806,15 +5787,15 @@
 		)
 		(uuid "44cf1747-15cd-4c80-91d0-d9ef712f9d2d")
 	)
-	(label "RGD2"
-		(at 226.06 176.53 0)
+	(label "INP_ATT_SE"
+		(at 207.01 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4c01cca8-b3f1-419e-ab10-32ed64056317")
+		(uuid "5323345b-a514-40ed-b908-c96f9db945dc")
 	)
 	(label "RG_MP"
 		(at 173.99 74.93 0)
@@ -5826,7 +5807,7 @@
 		)
 		(uuid "65b012e5-0c71-45fb-a4e2-55548089369d")
 	)
-	(label "INN_CON"
+	(label "INN_CON_D"
 		(at 50.8 236.22 0)
 		(effects
 			(font
@@ -5876,17 +5857,7 @@
 		)
 		(uuid "83dc4c42-f8f0-48be-a10c-33a2e80d839d")
 	)
-	(label "INP_ATT"
-		(at 208.28 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "853c7d13-dd9e-47e0-a30f-712b58da3433")
-	)
-	(label "INN_ATT"
+	(label "INN_ATT_D"
 		(at 218.44 274.32 0)
 		(effects
 			(font
@@ -5926,6 +5897,36 @@
 		)
 		(uuid "8a14a6e3-8f8e-43c3-a4e7-f110c4e2e155")
 	)
+	(label "RGD2"
+		(at 226.06 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ab1e15b-bb56-49c1-981e-4ce778c856da")
+	)
+	(label "INN_ATT_SE"
+		(at 172.72 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ca25dab-3068-4da2-b990-72b61c60c1c8")
+	)
+	(label "RGD1"
+		(at 226.06 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "941a9423-9552-4958-88e7-57497c72f0d1")
+	)
 	(label "RGD_MP"
 		(at 200.66 186.69 0)
 		(effects
@@ -5945,16 +5946,6 @@
 			(justify left bottom)
 		)
 		(uuid "a176836b-7e75-464b-b59e-482a2df30dff")
-	)
-	(label "INN_ATT"
-		(at 172.72 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9416fc8-7e4a-4590-8b66-03f8bf35b975")
 	)
 	(label "RG_CTR1_M"
 		(at 170.18 99.06 0)
@@ -6016,7 +6007,7 @@
 		)
 		(uuid "c1755b6f-4a00-43ce-94d7-40e9167c1098")
 	)
-	(label "INP_CON"
+	(label "INP_CON_D"
 		(at 50.8 194.31 0)
 		(effects
 			(font
@@ -6086,7 +6077,7 @@
 		)
 		(uuid "ee652a41-6698-4037-a0f4-fceb7e5bb428")
 	)
-	(label "INN_ATT"
+	(label "INN_ATT_SE"
 		(at 137.16 72.39 0)
 		(effects
 			(font
@@ -6115,16 +6106,6 @@
 			(justify left bottom)
 		)
 		(uuid "f8a7c2ed-4d78-48f4-aa48-a1e812bbf924")
-	)
-	(label "RGD1"
-		(at 226.06 232.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ff8ee713-5559-4b39-aa9c-e1eb2033a098")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -6528,7 +6509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 250.19 45.72 0)
 			(effects
 				(font
@@ -7146,7 +7127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 250.19 27.94 0)
 			(effects
 				(font
@@ -7375,9 +7356,6 @@
 				)
 				(hide yes)
 			)
-		)
-		(pin "6"
-			(uuid "109dc28f-c65a-40e6-8e9b-32e3c6cbf003")
 		)
 		(pin "5"
 			(uuid "9eef2d55-631f-4443-b72c-00eb48233c01")
@@ -7688,7 +7666,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "15n"
 			(at 356.87 185.4262 0)
 			(effects
 				(font
@@ -8035,7 +8013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 337.82 138.43 0)
 			(effects
 				(font
@@ -8269,7 +8247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x10_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 392.43 34.29 0)
 			(effects
 				(font
@@ -8387,9 +8365,6 @@
 				)
 				(hide yes)
 			)
-		)
-		(pin "6"
-			(uuid "8d7b4b26-b286-4ab6-a431-4f72e6573407")
 		)
 		(pin "5"
 			(uuid "2d192c68-1a7b-4da1-a8ef-ca89558e44b9")
@@ -8511,7 +8486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 337.82 129.54 0)
 			(effects
 				(font
@@ -8710,7 +8685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x10_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
 			(at 393.7 140.97 0)
 			(effects
 				(font
@@ -8994,7 +8969,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "15n"
 			(at 209.55 26.6762 0)
 			(effects
 				(font
@@ -9165,9 +9140,6 @@
 				)
 				(hide yes)
 			)
-		)
-		(pin "6"
-			(uuid "b062bf96-c96d-4801-b4aa-6681861d1408")
 		)
 		(pin "5"
 			(uuid "41f6e376-ad14-4a76-ba96-405003e9c1dd")
@@ -10907,7 +10879,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 250.19 19.05 0)
 			(effects
 				(font
@@ -11000,9 +10972,6 @@
 				)
 				(hide yes)
 			)
-		)
-		(pin "6"
-			(uuid "3f77e4fb-e040-4e8e-9ff9-3a19c94d7c36")
 		)
 		(pin "5"
 			(uuid "36fff514-e191-4c11-b7e0-2d4a11f707b7")
@@ -11607,7 +11576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 337.82 156.21 0)
 			(effects
 				(font
@@ -11803,7 +11772,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "15n"
 			(at 325.12 185.4262 0)
 			(effects
 				(font
@@ -12322,6 +12291,71 @@
 			(project "Mini-FE"
 				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
 					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 90.17 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f2892e4-33d2-4c13-802e-c6b3119c0937")
+		(property "Reference" "TP7"
+			(at 90.17 79.756 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 87.63 75.692 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm"
+			(at 85.09 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 85.09 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 90.17 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3f8a6dce-3b4d-4be7-a6f8-1816aa4da531")
+		)
+		(instances
+			(project "Mini-FE"
+				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -13083,7 +13117,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "15n"
 			(at 177.8 26.6762 0)
 			(effects
 				(font
@@ -13328,9 +13362,6 @@
 				)
 				(hide yes)
 			)
-		)
-		(pin "6"
-			(uuid "a2aab2ff-4833-4f1b-aefc-0e3369ceb985")
 		)
 		(pin "5"
 			(uuid "28293aa5-51bc-4425-a339-6943a5b03ed6")
@@ -14134,9 +14165,6 @@
 				(hide yes)
 			)
 		)
-		(pin "6"
-			(uuid "504da25a-b9d2-471e-aaff-69a4b08c2f41")
-		)
 		(pin "5"
 			(uuid "b0a30043-80e0-4237-b579-9c9936289bdd")
 		)
@@ -14492,6 +14520,71 @@
 			(project "Mini-FE"
 				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 66.04 236.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6f0023a-9036-4155-83ef-1a78e6fdf3cd")
+		(property "Reference" "TP9"
+			(at 66.04 243.586 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 63.5 239.522 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm"
+			(at 60.96 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 66.04 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "efa3a594-1e17-41df-8aa6-7cbaa97792ba")
+		)
+		(instances
+			(project "Mini-FE"
+				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -15006,7 +15099,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 250.19 36.83 0)
 			(effects
 				(font
@@ -15043,6 +15136,71 @@
 			(project "Mini-FE"
 				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 66.04 194.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dd6597c6-0f89-4726-9e09-b10de316e008")
+		(property "Reference" "TP8"
+			(at 66.04 186.944 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 68.58 191.008 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm"
+			(at 71.12 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 71.12 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 66.04 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b25a587c-2a20-4c86-9f00-ae55cd02743d")
+		)
+		(instances
+			(project "Mini-FE"
+				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -15111,6 +15269,71 @@
 			(project "Mini-FE"
 				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 90.17 30.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e045e6cd-011f-4a08-82ae-54113fc353db")
+		(property "Reference" "TP6"
+			(at 90.17 23.114 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 92.71 27.178 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm"
+			(at 95.25 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 90.17 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d703e85-deca-41be-bc23-d1fcfc4d0866")
+		)
+		(instances
+			(project "Mini-FE"
+				(path "/8d7d0102-088a-48ba-90bb-c663b75ea61b"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -15538,7 +15761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 337.82 147.32 0)
 			(effects
 				(font
